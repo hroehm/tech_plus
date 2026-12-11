@@ -2,10 +2,10 @@
 
 **This respository hosts the homework sections for Cybersecurity I Tech+ training.**  
   
-[Abbreviations Reference](https://hroehm/github.io/tech_plus/Abbreviations_Reference.html)  
+[Abbreviations Reference](hroehm/github.io/tech_plus/Abbreviations_Reference.html)  
   
 **Unit 01**  
-[Unit 01 Lesson 1.4.1](https://hroehm/github.io/tech_plus/U01_141.html)  
+[Unit 01 Lesson 1.4.1](hroehm/github.io/tech_plus/U01_141.html)  
   
 **Unit 02**  
 [Unit 02 Lesson 1.1.1](https://hroehm/github.io/tech_plus/U02_111.html)  
@@ -20,20 +20,13 @@
 [Unit 02 Lesson 4.3.4](https://hroehm/github.io/tech_plus/U02_434.html)  
 [Unit 02 Lesson 4.4.1](https://hroehm/github.io/tech_plus/U02_441.html)  
 
-**Unit 03**
-U03_131.html
-Add files via upload
-3 months ago
-U03_132.html
-Add files via upload
-3 months ago
-U03_133.html
-Add files via upload
-3 months ago
-U03_211.html
-Add files via upload
-3 months ago
-U03_212.html
+**Unit 03**  
+[Unit 03 Lesson 1.3.1](https://hroehm/github.io/tech_plus/U03_131.html)  
+[Unit 03 Lesson 1.3.2](https://hroehm/github.io/tech_plus/U03_132.html)  
+[Unit 03 Lesson 1.3.3](https://hroehm/github.io/tech_plus/U03_133.html)  
+[Unit 03 Lesson 2.1.1](https://hroehm/github.io/tech_plus/U03_211.html)  
+[Unit 03 Lesson 2.1.2](https://hroehm/github.io/tech_plus/U03_212.html)  
+
 Add files via upload
 3 months ago
 U03_221.html
