@@ -2,7 +2,7 @@
 
 **This respository hosts the homework sections for Cybersecurity I Tech+ training.**  
   
-[Abbreviations Reference](hroehm/github.io/tech_plus/Abbreviations_Reference.html)  
+[Abbreviations Reference](https://hroehm.github.io/tech_plus/Abbreviations_Reference.html))  
   
 **Unit 01**  
 [Unit 01 Lesson 1.4.1](hroehm/github.io/tech_plus/U01_141.html)  
