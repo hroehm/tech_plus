@@ -1,48 +1,26 @@
 # README  
 
-**This respository hosts the homework sections for Cybersecurity I Tech+ training. To access any of these pages use the following url followed by the name of the page you are wanting to view:**  
+**This respository hosts the homework sections for Cybersecurity I Tech+ training.**  
   
-[Abbreviations Reference](https://hroehm/github.io/tech_plus/Abbreviations_Reference.html)
+[Abbreviations Reference](https://hroehm/github.io/tech_plus/Abbreviations_Reference.html)  
   
-README.md
-Create README.md
-2 minutes ago
-U01_141.html
-Add files via upload
-3 months ago
-U02_111.html
-Add files via upload
-3 months ago
-U02_121.html
-Add files via upload
-3 months ago
-U02_122.html
-Add files via upload
-3 months ago
-U02_123.html
-Add files via upload
-3 months ago
-U02_411.html
-Add files via upload
-3 months ago
-U02_421.html
-Add files via upload
-3 months ago
-U02_431.html
-Add files via upload
-3 months ago
-U02_432.html
-Add files via upload
-3 months ago
-U02_433.html
-Add files via upload
-3 months ago
-U02_434.html
-Add files via upload
-3 months ago
-U02_441.html
-Add files via upload
-3 months ago
+**Unit 01**
+[Unit 01 Lesson 1.4.1](https://hroehm/github.io/tech_plus/U01_141.html)  
+  
+**Unit 02**  
+[Unit 02 Lesson 1.1.1](https://hroehm/github.io/tech_plus/U02_111.html)  
+[Unit 02 Lesson 1.2.1](https://hroehm/github.io/tech_plus/U02_121.html)  
+[Unit 02 Lesson 1.2.2](https://hroehm/github.io/tech_plus/U02_122.html)  
+[Unit 02 Lesson 1.2.3](https://hroehm/github.io/tech_plus/U02_123.html)  
+[Unit 02 Lesson 4.4.1](https://hroehm/github.io/tech_plus/U02_411.html)  
+[Unit 02 Lesson 4.2.1](https://hroehm/github.io/tech_plus/U02_421.html)  
+[Unit 02 Lesson 4.3.1](https://hroehm/github.io/tech_plus/U02_431.html)  
+[Unit 02 Lesson 4.3.2](https://hroehm/github.io/tech_plus/U02_432.html)  
+[Unit 02 Lesson 4.3.3](https://hroehm/github.io/tech_plus/U02_433.html)  
+[Unit 02 Lesson 4.3.4](https://hroehm/github.io/tech_plus/U02_434.html)  
+[Unit 02 Lesson 4.4.1](https://hroehm/github.io/tech_plus/U02_441.html)  
+
+**Unit 03**
 U03_131.html
 Add files via upload
 3 months ago
